@@ -8,4 +8,5 @@ This change is made for the pull request using the branch feature-testing
 This is made for the feature-practice
 This is made for the rebase testing in master
 This is the change made for the cherry-pick
+This is for the git reflog (it helps to restore the deleted commits)
 
