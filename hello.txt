@@ -13,4 +13,5 @@ This is for the git squash
 This is for the git squash 1 
 This is the commit for the hooks
 This is also for the hooks
+This is the day 22 practice of the git
 
